@@ -1,6 +1,6 @@
 ## Hi, I'm Jair
 
-Computer Science student at Ocean County College.
+Computer Science student at Princeton University.
 
 I like building things that solve real problems. My main project is a prototype of a Training Record Management System I built for a military base, a Django web app that manages training workflows for Air Force workcenters.
 
